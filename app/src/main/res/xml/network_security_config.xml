@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+        The app only talks to the TV on the local network. Samsung TVs from 2016-2018 only offer
+        an unencrypted WebSocket (ws://<tv>:8001), and the TV's IP address isn't known ahead of
+        time, so cleartext can't be limited to one domain. Newer TVs use wss://<tv>:8002 with a
+        pinned certificate (see PinningTrustManager).
+    -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

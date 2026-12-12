@@ -1,0 +1,6 @@
+<resources>
+    <!-- Window theme only; all in-app styling is done by the Compose Material 3 theme. -->
+    <style name="Theme.SamsungRemote" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF0A0B0D</item>
+    </style>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Normal (install-time) permission required by ConsumerIrManager.transmit(). -->
+    <uses-permission android:name="android.permission.TRANSMIT_IR" />
+
+    <!-- Wi-Fi control of Samsung smart TVs: remote keys, discovery on the local network, wake-up. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Reads the phone's own Wi-Fi address to know which network to search for the TV. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!--
+        Android 17 puts the local network behind a permission for apps that target it. Declared
+        now so the Wi-Fi remote keeps working when targetSdk is raised; MainActivity asks for it.
+    -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+
+    <!--
+        required="false" keeps the app installable on phones without an IR blaster;
+        those phones control the TV over Wi-Fi only.
+    -->
+    <uses-feature
+        android:name="android.hardware.consumerir"
+        android:required="false" />
+
+    <application
+        android:name=".RemoteApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SamsungRemote">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

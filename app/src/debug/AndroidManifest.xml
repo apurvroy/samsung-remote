@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Debug builds only: lets `adb shell am broadcast` send a key to the TV. -->
+        <receiver
+            android:name=".DebugTvReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.example.samsungremote.DEBUG_TV" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

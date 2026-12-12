@@ -1,0 +1,101 @@
+<resources>
+    <string name="app_name">Samsung Remote</string>
+
+    <string name="setup_title">Connect to your TV</string>
+    <string name="setup_body">This phone has no IR blaster, so the remote uses Wi-Fi. Turn the TV on and keep it on the same Wi-Fi.</string>
+    <string name="setup_body_known">%1$s isn\'t reachable. If it\'s off, press Power to wake it, or turn it on and search again.</string>
+    <string name="setup_find">Find my TV</string>
+    <string name="setup_enter_address">Enter IP address</string>
+    <string name="setup_allow">Press Allow on the TV, using the TV\'s own remote.</string>
+
+    <string name="status_default_tv">Samsung TV</string>
+    <string name="status_not_connected">No TV connected</string>
+    <string name="status_tap_to_connect">Tap to connect</string>
+    <string name="status_wifi_route">Wi-Fi · %1$s</string>
+    <string name="status_ir_route">IR · point the phone at the TV</string>
+    <string name="status_searching">Looking for your TV…</string>
+    <string name="status_waking">Waking the TV…</string>
+    <string name="status_waking_detail">This can take up to 30 seconds</string>
+
+    <string name="error_no_ir_emitter">This phone doesn\'t have an IR blaster.</string>
+    <string name="error_unsupported_frequency">Your IR blaster can\'t transmit at %1$.1f kHz (supports: %2$s).</string>
+    <string name="error_invalid_pattern">Couldn\'t build a valid IR signal: %1$s</string>
+    <string name="error_transmission_failed">Sending the IR signal failed: %1$s</string>
+    <string name="error_unknown_reason">unknown error</string>
+    <string name="error_profile_not_found">No TV profile is selected.</string>
+    <string name="error_unsupported_command">%1$s isn\'t available for %2$s TVs.</string>
+    <string name="error_unsupported_protocol">The %1$s IR protocol isn\'t supported yet.</string>
+    <string name="error_wifi_not_connected">No TV is connected yet. Connect to your TV over Wi-Fi first.</string>
+    <string name="error_wifi_unsupported">Wi-Fi control isn\'t available for %1$s TVs yet.</string>
+    <string name="error_invalid_address">\"%1$s\" isn\'t a valid IP address.</string>
+    <string name="error_connection_failed">Couldn\'t reach the TV: %1$s. Check that it\'s on and on the same Wi-Fi.</string>
+    <string name="error_connection_rejected">The TV didn\'t allow the connection. Try again and press Allow on the TV.</string>
+    <string name="error_not_on_wifi">Your phone isn\'t connected to Wi-Fi.</string>
+    <string name="error_no_tv_found">No Samsung TV found on %1$s. Make sure the TV is on and on the same Wi-Fi.</string>
+    <string name="error_no_tv_at_address">There\'s no Samsung TV at %1$s.</string>
+
+    <string name="notice_wifi_connected">Connected to %1$s over Wi-Fi</string>
+    <string name="notice_wifi_forgotten">TV forgotten</string>
+    <string name="notice_wake_sent">Wake-up signal sent. If the TV stays off, turn on \"Power On with Mobile\" in its settings.</string>
+    <string name="action_connect">Connect</string>
+
+    <string name="btn_connection">TV connection</string>
+
+    <string name="conn_title">TV connection</string>
+    <string name="conn_searching">Looking for TVs on your Wi-Fi…</string>
+    <string name="conn_choose">Found more than one TV on %1$s. Choose yours:</string>
+    <string name="conn_search_again">Search again</string>
+    <string name="conn_manual">Or enter the TV\'s IP address</string>
+    <string name="conn_manual_hint">On the TV: Settings › General › Network › Network Status › IP Settings.</string>
+    <string name="conn_address">TV IP address</string>
+    <string name="conn_connect">Connect</string>
+    <string name="conn_forget">Forget TV</string>
+    <string name="conn_help_title">Can\'t find your TV?</string>
+    <string name="conn_help_1">Turn the TV on. A TV that is fully off can\'t be found.</string>
+    <string name="conn_help_2">Put the phone and the TV on the same Wi-Fi. Guest networks often block this.</string>
+    <string name="conn_help_3">On the TV, open Settings › General › External Device Manager › Device Connection Manager and allow new devices.</string>
+    <string name="conn_help_4">To turn the TV on from this phone, enable Settings › General › Network › Expert Settings › Power On with Mobile.</string>
+    <string name="conn_details">%1$s · %2$s</string>
+    <string name="conn_how">Buttons go over Wi-Fi when the TV is connected, and over IR otherwise. The TV only asks to allow this phone the first time.</string>
+
+    <string name="wifi_state_not_set_up">Not connected</string>
+    <string name="wifi_state_disconnected">Not connected</string>
+    <string name="wifi_state_connecting">Connecting…</string>
+    <string name="wifi_state_approval">Press Allow on the TV</string>
+    <string name="wifi_state_connected">Wi-Fi</string>
+    <string name="wifi_state_failed">Not connected</string>
+    <string name="wifi_state_searching">Searching…</string>
+
+    <string name="btn_power">Power</string>
+    <string name="btn_input">Input</string>
+    <string name="btn_volume_up">Volume up</string>
+    <string name="btn_volume_down">Volume down</string>
+    <string name="btn_mute">Mute</string>
+    <string name="btn_channel_up">Channel up</string>
+    <string name="btn_channel_down">Channel down</string>
+    <string name="btn_up">Up</string>
+    <string name="btn_down">Down</string>
+    <string name="btn_left">Left</string>
+    <string name="btn_right">Right</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_menu">Menu</string>
+    <string name="btn_digit">Digit %1$d</string>
+    <string name="btn_info">Info</string>
+    <string name="btn_guide">Guide</string>
+    <string name="btn_exit">Exit</string>
+    <string name="btn_previous_channel">Previous channel</string>
+    <string name="btn_play">Play</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_rewind">Rewind</string>
+    <string name="btn_fast_forward">Fast forward</string>
+    <string name="mode_dpad">Keys</string>
+    <string name="mode_touchpad">Touch</string>
+    <string name="touchpad_hint">Swipe to move · Tap for OK</string>
+    <string name="touchpad_description">Touchpad. Swipe to move, tap for OK.</string>
+    <string name="btn_play_pause">Play or pause</string>
+    <string name="btn_keyboard">Number keyboard</string>
+    <string name="label_vol">VOL</string>
+    <string name="label_ch">CH</string>
+</resources>
